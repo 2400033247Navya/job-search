@@ -1,0 +1,40 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JobMatch</title>
+<style>
+body{font:15px/1.5 system-ui,sans-serif;max-width:760px;margin:32px auto;padding:0 16px;color:#1b1b2a}
+button{font:inherit;padding:6px 14px;border:0;border-radius:6px;background:#5b4bd6;color:#fff;cursor:pointer}
+input{font:inherit;padding:6px}.job{border:1px solid #ddd;border-radius:10px;padding:12px 16px;margin:10px 0}
+pre{white-space:pre-wrap;background:#f4f4f8;padding:12px;border-radius:8px}small{color:#666}
+</style>
+<h1>JobMatch</h1>
+<h3>1. Upload resume</h3>
+<input type="file" id="file" accept=".pdf,.docx,.txt"> <button onclick="upload()">Find jobs</button>
+<p id="profile"></p><div id="jobs"></div>
+<h3>2. Ask the assistant</h3>
+<p><small>Without an API key, use: search &lt;words&gt;, save &lt;id&gt;, hide &lt;id&gt;, location &lt;city&gt;</small></p>
+<input id="msg" size="40"> <button onclick="send()">Send</button><pre id="reply"></pre>
+<button onclick="forget()">Delete my data</button>
+<script>
+let uid; try{uid=localStorage.uid}catch(e){}
+uid=uid||crypto.randomUUID(); try{localStorage.uid=uid}catch(e){}
+const $=id=>document.getElementById(id);
+async function api(url,opt){const r=await fetch(url,opt);const j=await r.json();
+  if(!r.ok){alert(typeof j.detail==="string"?j.detail:"Request failed");throw 0}return j}
+function el(tag,text){const e=document.createElement(tag);e.textContent=text;return e}
+async function upload(){
+  if(!$("file").files[0])return alert("Choose a file first");
+  const f=new FormData();f.append("file",$("file").files[0]);
+  const p=await api("/resume?user_id="+uid,{method:"POST",body:f});
+  $("profile").textContent="Skills found: "+(p.skills.join(", ")||"none");await load()}
+async function load(){
+  const list=await api("/matches?user_id="+uid);$("jobs").replaceChildren();
+  for(const m of list){const d=el("div","");d.className="job";
+    d.append(el("b",m.job.title+" - "+m.job.company),el("div",m.job.location+" | id: "+m.job.id),
+      el("div",m.reason),el("small",m.missing_skills.length?"To learn: "+m.missing_skills.join(", "):""));
+    $("jobs").append(d)}}
+async function send(){
+  const r=await api("/chat",{method:"POST",headers:{"Content-Type":"application/json"},
+    body:JSON.stringify({user_id:uid,message:$("msg").value})});
+  $("reply").textContent=r.reply;await load()}
+async function forget(){await api("/users/"+uid,{method:"DELETE"});location.reload()}
+</script>

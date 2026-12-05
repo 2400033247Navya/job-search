@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+httpx
+pydantic>=2
+pypdf
+python-docx
+python-multipart
+numpy
+pytest
+# optional, for real semantic embeddings:
+# sentence-transformers

@@ -1,0 +1,2921 @@
+[
+ {
+  "id": "s1",
+  "title": "AI Engineer",
+  "company": "Northwind Labs",
+  "location": "Bengaluru",
+  "description": "Build LLM agents with tool use and RAG in Python and FastAPI.",
+  "skills": [
+   "agents",
+   "fastapi",
+   "llm",
+   "python",
+   "rag"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s2",
+  "title": "Search Engineer",
+  "company": "Northwind Labs",
+  "location": "Bengaluru",
+  "description": "Own semantic search and embeddings in Python with SQL.",
+  "skills": [
+   "embeddings",
+   "python",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s3",
+  "title": "Backend Developer",
+  "company": "Northwind Labs",
+  "location": "Bengaluru",
+  "description": "Design REST APIs in Python with Django, PostgreSQL and Docker.",
+  "skills": [
+   "django",
+   "docker",
+   "python",
+   "rest apis",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s4",
+  "title": "Frontend Developer",
+  "company": "Northwind Labs",
+  "location": "Bengaluru",
+  "description": "Build interfaces with React, TypeScript and JavaScript, designed in Figma.",
+  "skills": [
+   "figma",
+   "javascript",
+   "react",
+   "typescript"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s5",
+  "title": "Full Stack Developer",
+  "company": "Northwind Labs",
+  "location": "Bengaluru",
+  "description": "Ship features with React, Node.js and SQL using Git.",
+  "skills": [
+   "git",
+   "node.js",
+   "react",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s6",
+  "title": "Data Analyst",
+  "company": "Northwind Labs",
+  "location": "Bengaluru",
+  "description": "Analyse business data with SQL, Excel and pandas.",
+  "skills": [
+   "excel",
+   "pandas",
+   "sql"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s7",
+  "title": "ML Engineer",
+  "company": "Northwind Labs",
+  "location": "Bengaluru",
+  "description": "Train machine learning models with PyTorch and Python, deploy with Docker.",
+  "skills": [
+   "docker",
+   "machine learning",
+   "python",
+   "pytorch"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s8",
+  "title": "DevOps Engineer",
+  "company": "Northwind Labs",
+  "location": "Bengaluru",
+  "description": "Run Kubernetes and Docker on AWS.",
+  "skills": [
+   "aws",
+   "docker",
+   "git",
+   "kubernetes"
+  ],
+  "min_years": 3
+ },
+ {
+  "id": "s9",
+  "title": "Data Engineer",
+  "company": "Northwind Labs",
+  "location": "Bengaluru",
+  "description": "Build Spark pipelines in Python and SQL on AWS.",
+  "skills": [
+   "aws",
+   "python",
+   "spark",
+   "sql"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s10",
+  "title": "Java Developer",
+  "company": "Northwind Labs",
+  "location": "Bengaluru",
+  "description": "Maintain Java services and REST APIs backed by SQL.",
+  "skills": [
+   "java",
+   "rest apis",
+   "sql"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s11",
+  "title": "AI Engineer",
+  "company": "Bluepeak Systems",
+  "location": "Remote",
+  "description": "Build LLM agents with tool use and RAG in Python and FastAPI.",
+  "skills": [
+   "agents",
+   "fastapi",
+   "llm",
+   "python",
+   "rag"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s12",
+  "title": "Search Engineer",
+  "company": "Bluepeak Systems",
+  "location": "Remote",
+  "description": "Own semantic search and embeddings in Python with SQL.",
+  "skills": [
+   "embeddings",
+   "python",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s13",
+  "title": "Backend Developer",
+  "company": "Bluepeak Systems",
+  "location": "Remote",
+  "description": "Design REST APIs in Python with Django, PostgreSQL and Docker.",
+  "skills": [
+   "django",
+   "docker",
+   "python",
+   "rest apis",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s14",
+  "title": "Frontend Developer",
+  "company": "Bluepeak Systems",
+  "location": "Remote",
+  "description": "Build interfaces with React, TypeScript and JavaScript, designed in Figma.",
+  "skills": [
+   "figma",
+   "javascript",
+   "react",
+   "typescript"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s15",
+  "title": "Full Stack Developer",
+  "company": "Bluepeak Systems",
+  "location": "Remote",
+  "description": "Ship features with React, Node.js and SQL using Git.",
+  "skills": [
+   "git",
+   "node.js",
+   "react",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s16",
+  "title": "Data Analyst",
+  "company": "Bluepeak Systems",
+  "location": "Remote",
+  "description": "Analyse business data with SQL, Excel and pandas.",
+  "skills": [
+   "excel",
+   "pandas",
+   "sql"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s17",
+  "title": "ML Engineer",
+  "company": "Bluepeak Systems",
+  "location": "Remote",
+  "description": "Train machine learning models with PyTorch and Python, deploy with Docker.",
+  "skills": [
+   "docker",
+   "machine learning",
+   "python",
+   "pytorch"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s18",
+  "title": "DevOps Engineer",
+  "company": "Bluepeak Systems",
+  "location": "Remote",
+  "description": "Run Kubernetes and Docker on AWS.",
+  "skills": [
+   "aws",
+   "docker",
+   "git",
+   "kubernetes"
+  ],
+  "min_years": 3
+ },
+ {
+  "id": "s19",
+  "title": "Data Engineer",
+  "company": "Bluepeak Systems",
+  "location": "Remote",
+  "description": "Build Spark pipelines in Python and SQL on AWS.",
+  "skills": [
+   "aws",
+   "python",
+   "spark",
+   "sql"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s20",
+  "title": "Java Developer",
+  "company": "Bluepeak Systems",
+  "location": "Remote",
+  "description": "Maintain Java services and REST APIs backed by SQL.",
+  "skills": [
+   "java",
+   "rest apis",
+   "sql"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s21",
+  "title": "AI Engineer",
+  "company": "Lotus Analytics",
+  "location": "Pune",
+  "description": "Build LLM agents with tool use and RAG in Python and FastAPI.",
+  "skills": [
+   "agents",
+   "fastapi",
+   "llm",
+   "python",
+   "rag"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s22",
+  "title": "Search Engineer",
+  "company": "Lotus Analytics",
+  "location": "Pune",
+  "description": "Own semantic search and embeddings in Python with SQL.",
+  "skills": [
+   "embeddings",
+   "python",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s23",
+  "title": "Backend Developer",
+  "company": "Lotus Analytics",
+  "location": "Pune",
+  "description": "Design REST APIs in Python with Django, PostgreSQL and Docker.",
+  "skills": [
+   "django",
+   "docker",
+   "python",
+   "rest apis",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s24",
+  "title": "Frontend Developer",
+  "company": "Lotus Analytics",
+  "location": "Pune",
+  "description": "Build interfaces with React, TypeScript and JavaScript, designed in Figma.",
+  "skills": [
+   "figma",
+   "javascript",
+   "react",
+   "typescript"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s25",
+  "title": "Full Stack Developer",
+  "company": "Lotus Analytics",
+  "location": "Pune",
+  "description": "Ship features with React, Node.js and SQL using Git.",
+  "skills": [
+   "git",
+   "node.js",
+   "react",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s26",
+  "title": "Data Analyst",
+  "company": "Lotus Analytics",
+  "location": "Pune",
+  "description": "Analyse business data with SQL, Excel and pandas.",
+  "skills": [
+   "excel",
+   "pandas",
+   "sql"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s27",
+  "title": "ML Engineer",
+  "company": "Lotus Analytics",
+  "location": "Pune",
+  "description": "Train machine learning models with PyTorch and Python, deploy with Docker.",
+  "skills": [
+   "docker",
+   "machine learning",
+   "python",
+   "pytorch"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s28",
+  "title": "DevOps Engineer",
+  "company": "Lotus Analytics",
+  "location": "Pune",
+  "description": "Run Kubernetes and Docker on AWS.",
+  "skills": [
+   "aws",
+   "docker",
+   "git",
+   "kubernetes"
+  ],
+  "min_years": 3
+ },
+ {
+  "id": "s29",
+  "title": "Data Engineer",
+  "company": "Lotus Analytics",
+  "location": "Pune",
+  "description": "Build Spark pipelines in Python and SQL on AWS.",
+  "skills": [
+   "aws",
+   "python",
+   "spark",
+   "sql"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s30",
+  "title": "Java Developer",
+  "company": "Lotus Analytics",
+  "location": "Pune",
+  "description": "Maintain Java services and REST APIs backed by SQL.",
+  "skills": [
+   "java",
+   "rest apis",
+   "sql"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s31",
+  "title": "AI Engineer",
+  "company": "Sample Company Hyderabad",
+  "location": "Hyderabad",
+  "description": "Build LLM agents with tool use and RAG in Python and FastAPI.",
+  "skills": [
+   "agents",
+   "fastapi",
+   "llm",
+   "python",
+   "rag"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s32",
+  "title": "Search Engineer",
+  "company": "Sample Company Hyderabad",
+  "location": "Hyderabad",
+  "description": "Own semantic search and embeddings in Python with SQL.",
+  "skills": [
+   "embeddings",
+   "python",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s33",
+  "title": "Backend Developer",
+  "company": "Sample Company Hyderabad",
+  "location": "Hyderabad",
+  "description": "Design REST APIs in Python with Django, PostgreSQL and Docker.",
+  "skills": [
+   "django",
+   "docker",
+   "python",
+   "rest apis",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s34",
+  "title": "Frontend Developer",
+  "company": "Sample Company Hyderabad",
+  "location": "Hyderabad",
+  "description": "Build interfaces with React, TypeScript and JavaScript, designed in Figma.",
+  "skills": [
+   "figma",
+   "javascript",
+   "react",
+   "typescript"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s35",
+  "title": "Full Stack Developer",
+  "company": "Sample Company Hyderabad",
+  "location": "Hyderabad",
+  "description": "Ship features with React, Node.js and SQL using Git.",
+  "skills": [
+   "git",
+   "node.js",
+   "react",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s36",
+  "title": "Data Analyst",
+  "company": "Sample Company Hyderabad",
+  "location": "Hyderabad",
+  "description": "Analyse business data with SQL, Excel and pandas.",
+  "skills": [
+   "excel",
+   "pandas",
+   "sql"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s37",
+  "title": "ML Engineer",
+  "company": "Sample Company Hyderabad",
+  "location": "Hyderabad",
+  "description": "Train machine learning models with PyTorch and Python, deploy with Docker.",
+  "skills": [
+   "docker",
+   "machine learning",
+   "python",
+   "pytorch"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s38",
+  "title": "DevOps Engineer",
+  "company": "Sample Company Hyderabad",
+  "location": "Hyderabad",
+  "description": "Run Kubernetes and Docker on AWS.",
+  "skills": [
+   "aws",
+   "docker",
+   "git",
+   "kubernetes"
+  ],
+  "min_years": 3
+ },
+ {
+  "id": "s39",
+  "title": "Data Engineer",
+  "company": "Sample Company Hyderabad",
+  "location": "Hyderabad",
+  "description": "Build Spark pipelines in Python and SQL on AWS.",
+  "skills": [
+   "aws",
+   "python",
+   "spark",
+   "sql"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s40",
+  "title": "Java Developer",
+  "company": "Sample Company Hyderabad",
+  "location": "Hyderabad",
+  "description": "Maintain Java services and REST APIs backed by SQL.",
+  "skills": [
+   "java",
+   "rest apis",
+   "sql"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s41",
+  "title": "AI Engineer",
+  "company": "Sample Company Chennai",
+  "location": "Chennai",
+  "description": "Build LLM agents with tool use and RAG in Python and FastAPI.",
+  "skills": [
+   "agents",
+   "fastapi",
+   "llm",
+   "python",
+   "rag"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s42",
+  "title": "Search Engineer",
+  "company": "Sample Company Chennai",
+  "location": "Chennai",
+  "description": "Own semantic search and embeddings in Python with SQL.",
+  "skills": [
+   "embeddings",
+   "python",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s43",
+  "title": "Backend Developer",
+  "company": "Sample Company Chennai",
+  "location": "Chennai",
+  "description": "Design REST APIs in Python with Django, PostgreSQL and Docker.",
+  "skills": [
+   "django",
+   "docker",
+   "python",
+   "rest apis",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s44",
+  "title": "Frontend Developer",
+  "company": "Sample Company Chennai",
+  "location": "Chennai",
+  "description": "Build interfaces with React, TypeScript and JavaScript, designed in Figma.",
+  "skills": [
+   "figma",
+   "javascript",
+   "react",
+   "typescript"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s45",
+  "title": "Full Stack Developer",
+  "company": "Sample Company Chennai",
+  "location": "Chennai",
+  "description": "Ship features with React, Node.js and SQL using Git.",
+  "skills": [
+   "git",
+   "node.js",
+   "react",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s46",
+  "title": "Data Analyst",
+  "company": "Sample Company Chennai",
+  "location": "Chennai",
+  "description": "Analyse business data with SQL, Excel and pandas.",
+  "skills": [
+   "excel",
+   "pandas",
+   "sql"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s47",
+  "title": "ML Engineer",
+  "company": "Sample Company Chennai",
+  "location": "Chennai",
+  "description": "Train machine learning models with PyTorch and Python, deploy with Docker.",
+  "skills": [
+   "docker",
+   "machine learning",
+   "python",
+   "pytorch"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s48",
+  "title": "DevOps Engineer",
+  "company": "Sample Company Chennai",
+  "location": "Chennai",
+  "description": "Run Kubernetes and Docker on AWS.",
+  "skills": [
+   "aws",
+   "docker",
+   "git",
+   "kubernetes"
+  ],
+  "min_years": 3
+ },
+ {
+  "id": "s49",
+  "title": "Data Engineer",
+  "company": "Sample Company Chennai",
+  "location": "Chennai",
+  "description": "Build Spark pipelines in Python and SQL on AWS.",
+  "skills": [
+   "aws",
+   "python",
+   "spark",
+   "sql"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s50",
+  "title": "Java Developer",
+  "company": "Sample Company Chennai",
+  "location": "Chennai",
+  "description": "Maintain Java services and REST APIs backed by SQL.",
+  "skills": [
+   "java",
+   "rest apis",
+   "sql"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s51",
+  "title": "AI Engineer",
+  "company": "Sample Company Mumbai",
+  "location": "Mumbai",
+  "description": "Build LLM agents with tool use and RAG in Python and FastAPI.",
+  "skills": [
+   "agents",
+   "fastapi",
+   "llm",
+   "python",
+   "rag"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s52",
+  "title": "Search Engineer",
+  "company": "Sample Company Mumbai",
+  "location": "Mumbai",
+  "description": "Own semantic search and embeddings in Python with SQL.",
+  "skills": [
+   "embeddings",
+   "python",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s53",
+  "title": "Backend Developer",
+  "company": "Sample Company Mumbai",
+  "location": "Mumbai",
+  "description": "Design REST APIs in Python with Django, PostgreSQL and Docker.",
+  "skills": [
+   "django",
+   "docker",
+   "python",
+   "rest apis",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s54",
+  "title": "Frontend Developer",
+  "company": "Sample Company Mumbai",
+  "location": "Mumbai",
+  "description": "Build interfaces with React, TypeScript and JavaScript, designed in Figma.",
+  "skills": [
+   "figma",
+   "javascript",
+   "react",
+   "typescript"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s55",
+  "title": "Full Stack Developer",
+  "company": "Sample Company Mumbai",
+  "location": "Mumbai",
+  "description": "Ship features with React, Node.js and SQL using Git.",
+  "skills": [
+   "git",
+   "node.js",
+   "react",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s56",
+  "title": "Data Analyst",
+  "company": "Sample Company Mumbai",
+  "location": "Mumbai",
+  "description": "Analyse business data with SQL, Excel and pandas.",
+  "skills": [
+   "excel",
+   "pandas",
+   "sql"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s57",
+  "title": "ML Engineer",
+  "company": "Sample Company Mumbai",
+  "location": "Mumbai",
+  "description": "Train machine learning models with PyTorch and Python, deploy with Docker.",
+  "skills": [
+   "docker",
+   "machine learning",
+   "python",
+   "pytorch"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s58",
+  "title": "DevOps Engineer",
+  "company": "Sample Company Mumbai",
+  "location": "Mumbai",
+  "description": "Run Kubernetes and Docker on AWS.",
+  "skills": [
+   "aws",
+   "docker",
+   "git",
+   "kubernetes"
+  ],
+  "min_years": 3
+ },
+ {
+  "id": "s59",
+  "title": "Data Engineer",
+  "company": "Sample Company Mumbai",
+  "location": "Mumbai",
+  "description": "Build Spark pipelines in Python and SQL on AWS.",
+  "skills": [
+   "aws",
+   "python",
+   "spark",
+   "sql"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s60",
+  "title": "Java Developer",
+  "company": "Sample Company Mumbai",
+  "location": "Mumbai",
+  "description": "Maintain Java services and REST APIs backed by SQL.",
+  "skills": [
+   "java",
+   "rest apis",
+   "sql"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s61",
+  "title": "AI Engineer",
+  "company": "Sample Company Delhi",
+  "location": "Delhi",
+  "description": "Build LLM agents with tool use and RAG in Python and FastAPI.",
+  "skills": [
+   "agents",
+   "fastapi",
+   "llm",
+   "python",
+   "rag"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s62",
+  "title": "Search Engineer",
+  "company": "Sample Company Delhi",
+  "location": "Delhi",
+  "description": "Own semantic search and embeddings in Python with SQL.",
+  "skills": [
+   "embeddings",
+   "python",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s63",
+  "title": "Backend Developer",
+  "company": "Sample Company Delhi",
+  "location": "Delhi",
+  "description": "Design REST APIs in Python with Django, PostgreSQL and Docker.",
+  "skills": [
+   "django",
+   "docker",
+   "python",
+   "rest apis",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s64",
+  "title": "Frontend Developer",
+  "company": "Sample Company Delhi",
+  "location": "Delhi",
+  "description": "Build interfaces with React, TypeScript and JavaScript, designed in Figma.",
+  "skills": [
+   "figma",
+   "javascript",
+   "react",
+   "typescript"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s65",
+  "title": "Full Stack Developer",
+  "company": "Sample Company Delhi",
+  "location": "Delhi",
+  "description": "Ship features with React, Node.js and SQL using Git.",
+  "skills": [
+   "git",
+   "node.js",
+   "react",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s66",
+  "title": "Data Analyst",
+  "company": "Sample Company Delhi",
+  "location": "Delhi",
+  "description": "Analyse business data with SQL, Excel and pandas.",
+  "skills": [
+   "excel",
+   "pandas",
+   "sql"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s67",
+  "title": "ML Engineer",
+  "company": "Sample Company Delhi",
+  "location": "Delhi",
+  "description": "Train machine learning models with PyTorch and Python, deploy with Docker.",
+  "skills": [
+   "docker",
+   "machine learning",
+   "python",
+   "pytorch"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s68",
+  "title": "DevOps Engineer",
+  "company": "Sample Company Delhi",
+  "location": "Delhi",
+  "description": "Run Kubernetes and Docker on AWS.",
+  "skills": [
+   "aws",
+   "docker",
+   "git",
+   "kubernetes"
+  ],
+  "min_years": 3
+ },
+ {
+  "id": "s69",
+  "title": "Data Engineer",
+  "company": "Sample Company Delhi",
+  "location": "Delhi",
+  "description": "Build Spark pipelines in Python and SQL on AWS.",
+  "skills": [
+   "aws",
+   "python",
+   "spark",
+   "sql"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s70",
+  "title": "Java Developer",
+  "company": "Sample Company Delhi",
+  "location": "Delhi",
+  "description": "Maintain Java services and REST APIs backed by SQL.",
+  "skills": [
+   "java",
+   "rest apis",
+   "sql"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s71",
+  "title": "AI Engineer",
+  "company": "Sample Company Gurugram",
+  "location": "Gurugram",
+  "description": "Build LLM agents with tool use and RAG in Python and FastAPI.",
+  "skills": [
+   "agents",
+   "fastapi",
+   "llm",
+   "python",
+   "rag"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s72",
+  "title": "Search Engineer",
+  "company": "Sample Company Gurugram",
+  "location": "Gurugram",
+  "description": "Own semantic search and embeddings in Python with SQL.",
+  "skills": [
+   "embeddings",
+   "python",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s73",
+  "title": "Backend Developer",
+  "company": "Sample Company Gurugram",
+  "location": "Gurugram",
+  "description": "Design REST APIs in Python with Django, PostgreSQL and Docker.",
+  "skills": [
+   "django",
+   "docker",
+   "python",
+   "rest apis",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s74",
+  "title": "Frontend Developer",
+  "company": "Sample Company Gurugram",
+  "location": "Gurugram",
+  "description": "Build interfaces with React, TypeScript and JavaScript, designed in Figma.",
+  "skills": [
+   "figma",
+   "javascript",
+   "react",
+   "typescript"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s75",
+  "title": "Full Stack Developer",
+  "company": "Sample Company Gurugram",
+  "location": "Gurugram",
+  "description": "Ship features with React, Node.js and SQL using Git.",
+  "skills": [
+   "git",
+   "node.js",
+   "react",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s76",
+  "title": "Data Analyst",
+  "company": "Sample Company Gurugram",
+  "location": "Gurugram",
+  "description": "Analyse business data with SQL, Excel and pandas.",
+  "skills": [
+   "excel",
+   "pandas",
+   "sql"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s77",
+  "title": "ML Engineer",
+  "company": "Sample Company Gurugram",
+  "location": "Gurugram",
+  "description": "Train machine learning models with PyTorch and Python, deploy with Docker.",
+  "skills": [
+   "docker",
+   "machine learning",
+   "python",
+   "pytorch"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s78",
+  "title": "DevOps Engineer",
+  "company": "Sample Company Gurugram",
+  "location": "Gurugram",
+  "description": "Run Kubernetes and Docker on AWS.",
+  "skills": [
+   "aws",
+   "docker",
+   "git",
+   "kubernetes"
+  ],
+  "min_years": 3
+ },
+ {
+  "id": "s79",
+  "title": "Data Engineer",
+  "company": "Sample Company Gurugram",
+  "location": "Gurugram",
+  "description": "Build Spark pipelines in Python and SQL on AWS.",
+  "skills": [
+   "aws",
+   "python",
+   "spark",
+   "sql"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s80",
+  "title": "Java Developer",
+  "company": "Sample Company Gurugram",
+  "location": "Gurugram",
+  "description": "Maintain Java services and REST APIs backed by SQL.",
+  "skills": [
+   "java",
+   "rest apis",
+   "sql"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s81",
+  "title": "AI Engineer",
+  "company": "Sample Company Noida",
+  "location": "Noida",
+  "description": "Build LLM agents with tool use and RAG in Python and FastAPI.",
+  "skills": [
+   "agents",
+   "fastapi",
+   "llm",
+   "python",
+   "rag"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s82",
+  "title": "Search Engineer",
+  "company": "Sample Company Noida",
+  "location": "Noida",
+  "description": "Own semantic search and embeddings in Python with SQL.",
+  "skills": [
+   "embeddings",
+   "python",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s83",
+  "title": "Backend Developer",
+  "company": "Sample Company Noida",
+  "location": "Noida",
+  "description": "Design REST APIs in Python with Django, PostgreSQL and Docker.",
+  "skills": [
+   "django",
+   "docker",
+   "python",
+   "rest apis",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s84",
+  "title": "Frontend Developer",
+  "company": "Sample Company Noida",
+  "location": "Noida",
+  "description": "Build interfaces with React, TypeScript and JavaScript, designed in Figma.",
+  "skills": [
+   "figma",
+   "javascript",
+   "react",
+   "typescript"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s85",
+  "title": "Full Stack Developer",
+  "company": "Sample Company Noida",
+  "location": "Noida",
+  "description": "Ship features with React, Node.js and SQL using Git.",
+  "skills": [
+   "git",
+   "node.js",
+   "react",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s86",
+  "title": "Data Analyst",
+  "company": "Sample Company Noida",
+  "location": "Noida",
+  "description": "Analyse business data with SQL, Excel and pandas.",
+  "skills": [
+   "excel",
+   "pandas",
+   "sql"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s87",
+  "title": "ML Engineer",
+  "company": "Sample Company Noida",
+  "location": "Noida",
+  "description": "Train machine learning models with PyTorch and Python, deploy with Docker.",
+  "skills": [
+   "docker",
+   "machine learning",
+   "python",
+   "pytorch"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s88",
+  "title": "DevOps Engineer",
+  "company": "Sample Company Noida",
+  "location": "Noida",
+  "description": "Run Kubernetes and Docker on AWS.",
+  "skills": [
+   "aws",
+   "docker",
+   "git",
+   "kubernetes"
+  ],
+  "min_years": 3
+ },
+ {
+  "id": "s89",
+  "title": "Data Engineer",
+  "company": "Sample Company Noida",
+  "location": "Noida",
+  "description": "Build Spark pipelines in Python and SQL on AWS.",
+  "skills": [
+   "aws",
+   "python",
+   "spark",
+   "sql"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s90",
+  "title": "Java Developer",
+  "company": "Sample Company Noida",
+  "location": "Noida",
+  "description": "Maintain Java services and REST APIs backed by SQL.",
+  "skills": [
+   "java",
+   "rest apis",
+   "sql"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s91",
+  "title": "AI Engineer",
+  "company": "Sample Company Kolkata",
+  "location": "Kolkata",
+  "description": "Build LLM agents with tool use and RAG in Python and FastAPI.",
+  "skills": [
+   "agents",
+   "fastapi",
+   "llm",
+   "python",
+   "rag"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s92",
+  "title": "Search Engineer",
+  "company": "Sample Company Kolkata",
+  "location": "Kolkata",
+  "description": "Own semantic search and embeddings in Python with SQL.",
+  "skills": [
+   "embeddings",
+   "python",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s93",
+  "title": "Backend Developer",
+  "company": "Sample Company Kolkata",
+  "location": "Kolkata",
+  "description": "Design REST APIs in Python with Django, PostgreSQL and Docker.",
+  "skills": [
+   "django",
+   "docker",
+   "python",
+   "rest apis",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s94",
+  "title": "Frontend Developer",
+  "company": "Sample Company Kolkata",
+  "location": "Kolkata",
+  "description": "Build interfaces with React, TypeScript and JavaScript, designed in Figma.",
+  "skills": [
+   "figma",
+   "javascript",
+   "react",
+   "typescript"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s95",
+  "title": "Full Stack Developer",
+  "company": "Sample Company Kolkata",
+  "location": "Kolkata",
+  "description": "Ship features with React, Node.js and SQL using Git.",
+  "skills": [
+   "git",
+   "node.js",
+   "react",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s96",
+  "title": "Data Analyst",
+  "company": "Sample Company Kolkata",
+  "location": "Kolkata",
+  "description": "Analyse business data with SQL, Excel and pandas.",
+  "skills": [
+   "excel",
+   "pandas",
+   "sql"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s97",
+  "title": "ML Engineer",
+  "company": "Sample Company Kolkata",
+  "location": "Kolkata",
+  "description": "Train machine learning models with PyTorch and Python, deploy with Docker.",
+  "skills": [
+   "docker",
+   "machine learning",
+   "python",
+   "pytorch"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s98",
+  "title": "DevOps Engineer",
+  "company": "Sample Company Kolkata",
+  "location": "Kolkata",
+  "description": "Run Kubernetes and Docker on AWS.",
+  "skills": [
+   "aws",
+   "docker",
+   "git",
+   "kubernetes"
+  ],
+  "min_years": 3
+ },
+ {
+  "id": "s99",
+  "title": "Data Engineer",
+  "company": "Sample Company Kolkata",
+  "location": "Kolkata",
+  "description": "Build Spark pipelines in Python and SQL on AWS.",
+  "skills": [
+   "aws",
+   "python",
+   "spark",
+   "sql"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s100",
+  "title": "Java Developer",
+  "company": "Sample Company Kolkata",
+  "location": "Kolkata",
+  "description": "Maintain Java services and REST APIs backed by SQL.",
+  "skills": [
+   "java",
+   "rest apis",
+   "sql"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s101",
+  "title": "AI Engineer",
+  "company": "Sample Company Ahmedabad",
+  "location": "Ahmedabad",
+  "description": "Build LLM agents with tool use and RAG in Python and FastAPI.",
+  "skills": [
+   "agents",
+   "fastapi",
+   "llm",
+   "python",
+   "rag"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s102",
+  "title": "Search Engineer",
+  "company": "Sample Company Ahmedabad",
+  "location": "Ahmedabad",
+  "description": "Own semantic search and embeddings in Python with SQL.",
+  "skills": [
+   "embeddings",
+   "python",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s103",
+  "title": "Backend Developer",
+  "company": "Sample Company Ahmedabad",
+  "location": "Ahmedabad",
+  "description": "Design REST APIs in Python with Django, PostgreSQL and Docker.",
+  "skills": [
+   "django",
+   "docker",
+   "python",
+   "rest apis",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s104",
+  "title": "Frontend Developer",
+  "company": "Sample Company Ahmedabad",
+  "location": "Ahmedabad",
+  "description": "Build interfaces with React, TypeScript and JavaScript, designed in Figma.",
+  "skills": [
+   "figma",
+   "javascript",
+   "react",
+   "typescript"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s105",
+  "title": "Full Stack Developer",
+  "company": "Sample Company Ahmedabad",
+  "location": "Ahmedabad",
+  "description": "Ship features with React, Node.js and SQL using Git.",
+  "skills": [
+   "git",
+   "node.js",
+   "react",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s106",
+  "title": "Data Analyst",
+  "company": "Sample Company Ahmedabad",
+  "location": "Ahmedabad",
+  "description": "Analyse business data with SQL, Excel and pandas.",
+  "skills": [
+   "excel",
+   "pandas",
+   "sql"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s107",
+  "title": "ML Engineer",
+  "company": "Sample Company Ahmedabad",
+  "location": "Ahmedabad",
+  "description": "Train machine learning models with PyTorch and Python, deploy with Docker.",
+  "skills": [
+   "docker",
+   "machine learning",
+   "python",
+   "pytorch"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s108",
+  "title": "DevOps Engineer",
+  "company": "Sample Company Ahmedabad",
+  "location": "Ahmedabad",
+  "description": "Run Kubernetes and Docker on AWS.",
+  "skills": [
+   "aws",
+   "docker",
+   "git",
+   "kubernetes"
+  ],
+  "min_years": 3
+ },
+ {
+  "id": "s109",
+  "title": "Data Engineer",
+  "company": "Sample Company Ahmedabad",
+  "location": "Ahmedabad",
+  "description": "Build Spark pipelines in Python and SQL on AWS.",
+  "skills": [
+   "aws",
+   "python",
+   "spark",
+   "sql"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s110",
+  "title": "Java Developer",
+  "company": "Sample Company Ahmedabad",
+  "location": "Ahmedabad",
+  "description": "Maintain Java services and REST APIs backed by SQL.",
+  "skills": [
+   "java",
+   "rest apis",
+   "sql"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s111",
+  "title": "AI Engineer",
+  "company": "Sample Company Kochi",
+  "location": "Kochi",
+  "description": "Build LLM agents with tool use and RAG in Python and FastAPI.",
+  "skills": [
+   "agents",
+   "fastapi",
+   "llm",
+   "python",
+   "rag"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s112",
+  "title": "Search Engineer",
+  "company": "Sample Company Kochi",
+  "location": "Kochi",
+  "description": "Own semantic search and embeddings in Python with SQL.",
+  "skills": [
+   "embeddings",
+   "python",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s113",
+  "title": "Backend Developer",
+  "company": "Sample Company Kochi",
+  "location": "Kochi",
+  "description": "Design REST APIs in Python with Django, PostgreSQL and Docker.",
+  "skills": [
+   "django",
+   "docker",
+   "python",
+   "rest apis",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s114",
+  "title": "Frontend Developer",
+  "company": "Sample Company Kochi",
+  "location": "Kochi",
+  "description": "Build interfaces with React, TypeScript and JavaScript, designed in Figma.",
+  "skills": [
+   "figma",
+   "javascript",
+   "react",
+   "typescript"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s115",
+  "title": "Full Stack Developer",
+  "company": "Sample Company Kochi",
+  "location": "Kochi",
+  "description": "Ship features with React, Node.js and SQL using Git.",
+  "skills": [
+   "git",
+   "node.js",
+   "react",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s116",
+  "title": "Data Analyst",
+  "company": "Sample Company Kochi",
+  "location": "Kochi",
+  "description": "Analyse business data with SQL, Excel and pandas.",
+  "skills": [
+   "excel",
+   "pandas",
+   "sql"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s117",
+  "title": "ML Engineer",
+  "company": "Sample Company Kochi",
+  "location": "Kochi",
+  "description": "Train machine learning models with PyTorch and Python, deploy with Docker.",
+  "skills": [
+   "docker",
+   "machine learning",
+   "python",
+   "pytorch"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s118",
+  "title": "DevOps Engineer",
+  "company": "Sample Company Kochi",
+  "location": "Kochi",
+  "description": "Run Kubernetes and Docker on AWS.",
+  "skills": [
+   "aws",
+   "docker",
+   "git",
+   "kubernetes"
+  ],
+  "min_years": 3
+ },
+ {
+  "id": "s119",
+  "title": "Data Engineer",
+  "company": "Sample Company Kochi",
+  "location": "Kochi",
+  "description": "Build Spark pipelines in Python and SQL on AWS.",
+  "skills": [
+   "aws",
+   "python",
+   "spark",
+   "sql"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s120",
+  "title": "Java Developer",
+  "company": "Sample Company Kochi",
+  "location": "Kochi",
+  "description": "Maintain Java services and REST APIs backed by SQL.",
+  "skills": [
+   "java",
+   "rest apis",
+   "sql"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s121",
+  "title": "AI Engineer",
+  "company": "Sample Company Thiruvananthapuram",
+  "location": "Thiruvananthapuram",
+  "description": "Build LLM agents with tool use and RAG in Python and FastAPI.",
+  "skills": [
+   "agents",
+   "fastapi",
+   "llm",
+   "python",
+   "rag"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s122",
+  "title": "Search Engineer",
+  "company": "Sample Company Thiruvananthapuram",
+  "location": "Thiruvananthapuram",
+  "description": "Own semantic search and embeddings in Python with SQL.",
+  "skills": [
+   "embeddings",
+   "python",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s123",
+  "title": "Backend Developer",
+  "company": "Sample Company Thiruvananthapuram",
+  "location": "Thiruvananthapuram",
+  "description": "Design REST APIs in Python with Django, PostgreSQL and Docker.",
+  "skills": [
+   "django",
+   "docker",
+   "python",
+   "rest apis",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s124",
+  "title": "Frontend Developer",
+  "company": "Sample Company Thiruvananthapuram",
+  "location": "Thiruvananthapuram",
+  "description": "Build interfaces with React, TypeScript and JavaScript, designed in Figma.",
+  "skills": [
+   "figma",
+   "javascript",
+   "react",
+   "typescript"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s125",
+  "title": "Full Stack Developer",
+  "company": "Sample Company Thiruvananthapuram",
+  "location": "Thiruvananthapuram",
+  "description": "Ship features with React, Node.js and SQL using Git.",
+  "skills": [
+   "git",
+   "node.js",
+   "react",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s126",
+  "title": "Data Analyst",
+  "company": "Sample Company Thiruvananthapuram",
+  "location": "Thiruvananthapuram",
+  "description": "Analyse business data with SQL, Excel and pandas.",
+  "skills": [
+   "excel",
+   "pandas",
+   "sql"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s127",
+  "title": "ML Engineer",
+  "company": "Sample Company Thiruvananthapuram",
+  "location": "Thiruvananthapuram",
+  "description": "Train machine learning models with PyTorch and Python, deploy with Docker.",
+  "skills": [
+   "docker",
+   "machine learning",
+   "python",
+   "pytorch"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s128",
+  "title": "DevOps Engineer",
+  "company": "Sample Company Thiruvananthapuram",
+  "location": "Thiruvananthapuram",
+  "description": "Run Kubernetes and Docker on AWS.",
+  "skills": [
+   "aws",
+   "docker",
+   "git",
+   "kubernetes"
+  ],
+  "min_years": 3
+ },
+ {
+  "id": "s129",
+  "title": "Data Engineer",
+  "company": "Sample Company Thiruvananthapuram",
+  "location": "Thiruvananthapuram",
+  "description": "Build Spark pipelines in Python and SQL on AWS.",
+  "skills": [
+   "aws",
+   "python",
+   "spark",
+   "sql"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s130",
+  "title": "Java Developer",
+  "company": "Sample Company Thiruvananthapuram",
+  "location": "Thiruvananthapuram",
+  "description": "Maintain Java services and REST APIs backed by SQL.",
+  "skills": [
+   "java",
+   "rest apis",
+   "sql"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s131",
+  "title": "AI Engineer",
+  "company": "Sample Company Coimbatore",
+  "location": "Coimbatore",
+  "description": "Build LLM agents with tool use and RAG in Python and FastAPI.",
+  "skills": [
+   "agents",
+   "fastapi",
+   "llm",
+   "python",
+   "rag"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s132",
+  "title": "Search Engineer",
+  "company": "Sample Company Coimbatore",
+  "location": "Coimbatore",
+  "description": "Own semantic search and embeddings in Python with SQL.",
+  "skills": [
+   "embeddings",
+   "python",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s133",
+  "title": "Backend Developer",
+  "company": "Sample Company Coimbatore",
+  "location": "Coimbatore",
+  "description": "Design REST APIs in Python with Django, PostgreSQL and Docker.",
+  "skills": [
+   "django",
+   "docker",
+   "python",
+   "rest apis",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s134",
+  "title": "Frontend Developer",
+  "company": "Sample Company Coimbatore",
+  "location": "Coimbatore",
+  "description": "Build interfaces with React, TypeScript and JavaScript, designed in Figma.",
+  "skills": [
+   "figma",
+   "javascript",
+   "react",
+   "typescript"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s135",
+  "title": "Full Stack Developer",
+  "company": "Sample Company Coimbatore",
+  "location": "Coimbatore",
+  "description": "Ship features with React, Node.js and SQL using Git.",
+  "skills": [
+   "git",
+   "node.js",
+   "react",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s136",
+  "title": "Data Analyst",
+  "company": "Sample Company Coimbatore",
+  "location": "Coimbatore",
+  "description": "Analyse business data with SQL, Excel and pandas.",
+  "skills": [
+   "excel",
+   "pandas",
+   "sql"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s137",
+  "title": "ML Engineer",
+  "company": "Sample Company Coimbatore",
+  "location": "Coimbatore",
+  "description": "Train machine learning models with PyTorch and Python, deploy with Docker.",
+  "skills": [
+   "docker",
+   "machine learning",
+   "python",
+   "pytorch"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s138",
+  "title": "DevOps Engineer",
+  "company": "Sample Company Coimbatore",
+  "location": "Coimbatore",
+  "description": "Run Kubernetes and Docker on AWS.",
+  "skills": [
+   "aws",
+   "docker",
+   "git",
+   "kubernetes"
+  ],
+  "min_years": 3
+ },
+ {
+  "id": "s139",
+  "title": "Data Engineer",
+  "company": "Sample Company Coimbatore",
+  "location": "Coimbatore",
+  "description": "Build Spark pipelines in Python and SQL on AWS.",
+  "skills": [
+   "aws",
+   "python",
+   "spark",
+   "sql"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s140",
+  "title": "Java Developer",
+  "company": "Sample Company Coimbatore",
+  "location": "Coimbatore",
+  "description": "Maintain Java services and REST APIs backed by SQL.",
+  "skills": [
+   "java",
+   "rest apis",
+   "sql"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s141",
+  "title": "AI Engineer",
+  "company": "Sample Company Indore",
+  "location": "Indore",
+  "description": "Build LLM agents with tool use and RAG in Python and FastAPI.",
+  "skills": [
+   "agents",
+   "fastapi",
+   "llm",
+   "python",
+   "rag"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s142",
+  "title": "Search Engineer",
+  "company": "Sample Company Indore",
+  "location": "Indore",
+  "description": "Own semantic search and embeddings in Python with SQL.",
+  "skills": [
+   "embeddings",
+   "python",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s143",
+  "title": "Backend Developer",
+  "company": "Sample Company Indore",
+  "location": "Indore",
+  "description": "Design REST APIs in Python with Django, PostgreSQL and Docker.",
+  "skills": [
+   "django",
+   "docker",
+   "python",
+   "rest apis",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s144",
+  "title": "Frontend Developer",
+  "company": "Sample Company Indore",
+  "location": "Indore",
+  "description": "Build interfaces with React, TypeScript and JavaScript, designed in Figma.",
+  "skills": [
+   "figma",
+   "javascript",
+   "react",
+   "typescript"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s145",
+  "title": "Full Stack Developer",
+  "company": "Sample Company Indore",
+  "location": "Indore",
+  "description": "Ship features with React, Node.js and SQL using Git.",
+  "skills": [
+   "git",
+   "node.js",
+   "react",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s146",
+  "title": "Data Analyst",
+  "company": "Sample Company Indore",
+  "location": "Indore",
+  "description": "Analyse business data with SQL, Excel and pandas.",
+  "skills": [
+   "excel",
+   "pandas",
+   "sql"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s147",
+  "title": "ML Engineer",
+  "company": "Sample Company Indore",
+  "location": "Indore",
+  "description": "Train machine learning models with PyTorch and Python, deploy with Docker.",
+  "skills": [
+   "docker",
+   "machine learning",
+   "python",
+   "pytorch"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s148",
+  "title": "DevOps Engineer",
+  "company": "Sample Company Indore",
+  "location": "Indore",
+  "description": "Run Kubernetes and Docker on AWS.",
+  "skills": [
+   "aws",
+   "docker",
+   "git",
+   "kubernetes"
+  ],
+  "min_years": 3
+ },
+ {
+  "id": "s149",
+  "title": "Data Engineer",
+  "company": "Sample Company Indore",
+  "location": "Indore",
+  "description": "Build Spark pipelines in Python and SQL on AWS.",
+  "skills": [
+   "aws",
+   "python",
+   "spark",
+   "sql"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s150",
+  "title": "Java Developer",
+  "company": "Sample Company Indore",
+  "location": "Indore",
+  "description": "Maintain Java services and REST APIs backed by SQL.",
+  "skills": [
+   "java",
+   "rest apis",
+   "sql"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s151",
+  "title": "AI Engineer",
+  "company": "Sample Company Jaipur",
+  "location": "Jaipur",
+  "description": "Build LLM agents with tool use and RAG in Python and FastAPI.",
+  "skills": [
+   "agents",
+   "fastapi",
+   "llm",
+   "python",
+   "rag"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s152",
+  "title": "Search Engineer",
+  "company": "Sample Company Jaipur",
+  "location": "Jaipur",
+  "description": "Own semantic search and embeddings in Python with SQL.",
+  "skills": [
+   "embeddings",
+   "python",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s153",
+  "title": "Backend Developer",
+  "company": "Sample Company Jaipur",
+  "location": "Jaipur",
+  "description": "Design REST APIs in Python with Django, PostgreSQL and Docker.",
+  "skills": [
+   "django",
+   "docker",
+   "python",
+   "rest apis",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s154",
+  "title": "Frontend Developer",
+  "company": "Sample Company Jaipur",
+  "location": "Jaipur",
+  "description": "Build interfaces with React, TypeScript and JavaScript, designed in Figma.",
+  "skills": [
+   "figma",
+   "javascript",
+   "react",
+   "typescript"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s155",
+  "title": "Full Stack Developer",
+  "company": "Sample Company Jaipur",
+  "location": "Jaipur",
+  "description": "Ship features with React, Node.js and SQL using Git.",
+  "skills": [
+   "git",
+   "node.js",
+   "react",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s156",
+  "title": "Data Analyst",
+  "company": "Sample Company Jaipur",
+  "location": "Jaipur",
+  "description": "Analyse business data with SQL, Excel and pandas.",
+  "skills": [
+   "excel",
+   "pandas",
+   "sql"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s157",
+  "title": "ML Engineer",
+  "company": "Sample Company Jaipur",
+  "location": "Jaipur",
+  "description": "Train machine learning models with PyTorch and Python, deploy with Docker.",
+  "skills": [
+   "docker",
+   "machine learning",
+   "python",
+   "pytorch"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s158",
+  "title": "DevOps Engineer",
+  "company": "Sample Company Jaipur",
+  "location": "Jaipur",
+  "description": "Run Kubernetes and Docker on AWS.",
+  "skills": [
+   "aws",
+   "docker",
+   "git",
+   "kubernetes"
+  ],
+  "min_years": 3
+ },
+ {
+  "id": "s159",
+  "title": "Data Engineer",
+  "company": "Sample Company Jaipur",
+  "location": "Jaipur",
+  "description": "Build Spark pipelines in Python and SQL on AWS.",
+  "skills": [
+   "aws",
+   "python",
+   "spark",
+   "sql"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s160",
+  "title": "Java Developer",
+  "company": "Sample Company Jaipur",
+  "location": "Jaipur",
+  "description": "Maintain Java services and REST APIs backed by SQL.",
+  "skills": [
+   "java",
+   "rest apis",
+   "sql"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s161",
+  "title": "AI Engineer",
+  "company": "Sample Company Chandigarh",
+  "location": "Chandigarh",
+  "description": "Build LLM agents with tool use and RAG in Python and FastAPI.",
+  "skills": [
+   "agents",
+   "fastapi",
+   "llm",
+   "python",
+   "rag"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s162",
+  "title": "Search Engineer",
+  "company": "Sample Company Chandigarh",
+  "location": "Chandigarh",
+  "description": "Own semantic search and embeddings in Python with SQL.",
+  "skills": [
+   "embeddings",
+   "python",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s163",
+  "title": "Backend Developer",
+  "company": "Sample Company Chandigarh",
+  "location": "Chandigarh",
+  "description": "Design REST APIs in Python with Django, PostgreSQL and Docker.",
+  "skills": [
+   "django",
+   "docker",
+   "python",
+   "rest apis",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s164",
+  "title": "Frontend Developer",
+  "company": "Sample Company Chandigarh",
+  "location": "Chandigarh",
+  "description": "Build interfaces with React, TypeScript and JavaScript, designed in Figma.",
+  "skills": [
+   "figma",
+   "javascript",
+   "react",
+   "typescript"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s165",
+  "title": "Full Stack Developer",
+  "company": "Sample Company Chandigarh",
+  "location": "Chandigarh",
+  "description": "Ship features with React, Node.js and SQL using Git.",
+  "skills": [
+   "git",
+   "node.js",
+   "react",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s166",
+  "title": "Data Analyst",
+  "company": "Sample Company Chandigarh",
+  "location": "Chandigarh",
+  "description": "Analyse business data with SQL, Excel and pandas.",
+  "skills": [
+   "excel",
+   "pandas",
+   "sql"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s167",
+  "title": "ML Engineer",
+  "company": "Sample Company Chandigarh",
+  "location": "Chandigarh",
+  "description": "Train machine learning models with PyTorch and Python, deploy with Docker.",
+  "skills": [
+   "docker",
+   "machine learning",
+   "python",
+   "pytorch"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s168",
+  "title": "DevOps Engineer",
+  "company": "Sample Company Chandigarh",
+  "location": "Chandigarh",
+  "description": "Run Kubernetes and Docker on AWS.",
+  "skills": [
+   "aws",
+   "docker",
+   "git",
+   "kubernetes"
+  ],
+  "min_years": 3
+ },
+ {
+  "id": "s169",
+  "title": "Data Engineer",
+  "company": "Sample Company Chandigarh",
+  "location": "Chandigarh",
+  "description": "Build Spark pipelines in Python and SQL on AWS.",
+  "skills": [
+   "aws",
+   "python",
+   "spark",
+   "sql"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s170",
+  "title": "Java Developer",
+  "company": "Sample Company Chandigarh",
+  "location": "Chandigarh",
+  "description": "Maintain Java services and REST APIs backed by SQL.",
+  "skills": [
+   "java",
+   "rest apis",
+   "sql"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s171",
+  "title": "AI Engineer",
+  "company": "Sample Company Nagpur",
+  "location": "Nagpur",
+  "description": "Build LLM agents with tool use and RAG in Python and FastAPI.",
+  "skills": [
+   "agents",
+   "fastapi",
+   "llm",
+   "python",
+   "rag"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s172",
+  "title": "Search Engineer",
+  "company": "Sample Company Nagpur",
+  "location": "Nagpur",
+  "description": "Own semantic search and embeddings in Python with SQL.",
+  "skills": [
+   "embeddings",
+   "python",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s173",
+  "title": "Backend Developer",
+  "company": "Sample Company Nagpur",
+  "location": "Nagpur",
+  "description": "Design REST APIs in Python with Django, PostgreSQL and Docker.",
+  "skills": [
+   "django",
+   "docker",
+   "python",
+   "rest apis",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s174",
+  "title": "Frontend Developer",
+  "company": "Sample Company Nagpur",
+  "location": "Nagpur",
+  "description": "Build interfaces with React, TypeScript and JavaScript, designed in Figma.",
+  "skills": [
+   "figma",
+   "javascript",
+   "react",
+   "typescript"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s175",
+  "title": "Full Stack Developer",
+  "company": "Sample Company Nagpur",
+  "location": "Nagpur",
+  "description": "Ship features with React, Node.js and SQL using Git.",
+  "skills": [
+   "git",
+   "node.js",
+   "react",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s176",
+  "title": "Data Analyst",
+  "company": "Sample Company Nagpur",
+  "location": "Nagpur",
+  "description": "Analyse business data with SQL, Excel and pandas.",
+  "skills": [
+   "excel",
+   "pandas",
+   "sql"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s177",
+  "title": "ML Engineer",
+  "company": "Sample Company Nagpur",
+  "location": "Nagpur",
+  "description": "Train machine learning models with PyTorch and Python, deploy with Docker.",
+  "skills": [
+   "docker",
+   "machine learning",
+   "python",
+   "pytorch"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s178",
+  "title": "DevOps Engineer",
+  "company": "Sample Company Nagpur",
+  "location": "Nagpur",
+  "description": "Run Kubernetes and Docker on AWS.",
+  "skills": [
+   "aws",
+   "docker",
+   "git",
+   "kubernetes"
+  ],
+  "min_years": 3
+ },
+ {
+  "id": "s179",
+  "title": "Data Engineer",
+  "company": "Sample Company Nagpur",
+  "location": "Nagpur",
+  "description": "Build Spark pipelines in Python and SQL on AWS.",
+  "skills": [
+   "aws",
+   "python",
+   "spark",
+   "sql"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s180",
+  "title": "Java Developer",
+  "company": "Sample Company Nagpur",
+  "location": "Nagpur",
+  "description": "Maintain Java services and REST APIs backed by SQL.",
+  "skills": [
+   "java",
+   "rest apis",
+   "sql"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s181",
+  "title": "AI Engineer",
+  "company": "Sample Company Bhubaneswar",
+  "location": "Bhubaneswar",
+  "description": "Build LLM agents with tool use and RAG in Python and FastAPI.",
+  "skills": [
+   "agents",
+   "fastapi",
+   "llm",
+   "python",
+   "rag"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s182",
+  "title": "Search Engineer",
+  "company": "Sample Company Bhubaneswar",
+  "location": "Bhubaneswar",
+  "description": "Own semantic search and embeddings in Python with SQL.",
+  "skills": [
+   "embeddings",
+   "python",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s183",
+  "title": "Backend Developer",
+  "company": "Sample Company Bhubaneswar",
+  "location": "Bhubaneswar",
+  "description": "Design REST APIs in Python with Django, PostgreSQL and Docker.",
+  "skills": [
+   "django",
+   "docker",
+   "python",
+   "rest apis",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s184",
+  "title": "Frontend Developer",
+  "company": "Sample Company Bhubaneswar",
+  "location": "Bhubaneswar",
+  "description": "Build interfaces with React, TypeScript and JavaScript, designed in Figma.",
+  "skills": [
+   "figma",
+   "javascript",
+   "react",
+   "typescript"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s185",
+  "title": "Full Stack Developer",
+  "company": "Sample Company Bhubaneswar",
+  "location": "Bhubaneswar",
+  "description": "Ship features with React, Node.js and SQL using Git.",
+  "skills": [
+   "git",
+   "node.js",
+   "react",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s186",
+  "title": "Data Analyst",
+  "company": "Sample Company Bhubaneswar",
+  "location": "Bhubaneswar",
+  "description": "Analyse business data with SQL, Excel and pandas.",
+  "skills": [
+   "excel",
+   "pandas",
+   "sql"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s187",
+  "title": "ML Engineer",
+  "company": "Sample Company Bhubaneswar",
+  "location": "Bhubaneswar",
+  "description": "Train machine learning models with PyTorch and Python, deploy with Docker.",
+  "skills": [
+   "docker",
+   "machine learning",
+   "python",
+   "pytorch"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s188",
+  "title": "DevOps Engineer",
+  "company": "Sample Company Bhubaneswar",
+  "location": "Bhubaneswar",
+  "description": "Run Kubernetes and Docker on AWS.",
+  "skills": [
+   "aws",
+   "docker",
+   "git",
+   "kubernetes"
+  ],
+  "min_years": 3
+ },
+ {
+  "id": "s189",
+  "title": "Data Engineer",
+  "company": "Sample Company Bhubaneswar",
+  "location": "Bhubaneswar",
+  "description": "Build Spark pipelines in Python and SQL on AWS.",
+  "skills": [
+   "aws",
+   "python",
+   "spark",
+   "sql"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s190",
+  "title": "Java Developer",
+  "company": "Sample Company Bhubaneswar",
+  "location": "Bhubaneswar",
+  "description": "Maintain Java services and REST APIs backed by SQL.",
+  "skills": [
+   "java",
+   "rest apis",
+   "sql"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s191",
+  "title": "AI Engineer",
+  "company": "Sample Company Visakhapatnam",
+  "location": "Visakhapatnam",
+  "description": "Build LLM agents with tool use and RAG in Python and FastAPI.",
+  "skills": [
+   "agents",
+   "fastapi",
+   "llm",
+   "python",
+   "rag"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s192",
+  "title": "Search Engineer",
+  "company": "Sample Company Visakhapatnam",
+  "location": "Visakhapatnam",
+  "description": "Own semantic search and embeddings in Python with SQL.",
+  "skills": [
+   "embeddings",
+   "python",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s193",
+  "title": "Backend Developer",
+  "company": "Sample Company Visakhapatnam",
+  "location": "Visakhapatnam",
+  "description": "Design REST APIs in Python with Django, PostgreSQL and Docker.",
+  "skills": [
+   "django",
+   "docker",
+   "python",
+   "rest apis",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s194",
+  "title": "Frontend Developer",
+  "company": "Sample Company Visakhapatnam",
+  "location": "Visakhapatnam",
+  "description": "Build interfaces with React, TypeScript and JavaScript, designed in Figma.",
+  "skills": [
+   "figma",
+   "javascript",
+   "react",
+   "typescript"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s195",
+  "title": "Full Stack Developer",
+  "company": "Sample Company Visakhapatnam",
+  "location": "Visakhapatnam",
+  "description": "Ship features with React, Node.js and SQL using Git.",
+  "skills": [
+   "git",
+   "node.js",
+   "react",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s196",
+  "title": "Data Analyst",
+  "company": "Sample Company Visakhapatnam",
+  "location": "Visakhapatnam",
+  "description": "Analyse business data with SQL, Excel and pandas.",
+  "skills": [
+   "excel",
+   "pandas",
+   "sql"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s197",
+  "title": "ML Engineer",
+  "company": "Sample Company Visakhapatnam",
+  "location": "Visakhapatnam",
+  "description": "Train machine learning models with PyTorch and Python, deploy with Docker.",
+  "skills": [
+   "docker",
+   "machine learning",
+   "python",
+   "pytorch"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s198",
+  "title": "DevOps Engineer",
+  "company": "Sample Company Visakhapatnam",
+  "location": "Visakhapatnam",
+  "description": "Run Kubernetes and Docker on AWS.",
+  "skills": [
+   "aws",
+   "docker",
+   "git",
+   "kubernetes"
+  ],
+  "min_years": 3
+ },
+ {
+  "id": "s199",
+  "title": "Data Engineer",
+  "company": "Sample Company Visakhapatnam",
+  "location": "Visakhapatnam",
+  "description": "Build Spark pipelines in Python and SQL on AWS.",
+  "skills": [
+   "aws",
+   "python",
+   "spark",
+   "sql"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s200",
+  "title": "Java Developer",
+  "company": "Sample Company Visakhapatnam",
+  "location": "Visakhapatnam",
+  "description": "Maintain Java services and REST APIs backed by SQL.",
+  "skills": [
+   "java",
+   "rest apis",
+   "sql"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s201",
+  "title": "AI Engineer",
+  "company": "Sample Company Mysuru",
+  "location": "Mysuru",
+  "description": "Build LLM agents with tool use and RAG in Python and FastAPI.",
+  "skills": [
+   "agents",
+   "fastapi",
+   "llm",
+   "python",
+   "rag"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s202",
+  "title": "Search Engineer",
+  "company": "Sample Company Mysuru",
+  "location": "Mysuru",
+  "description": "Own semantic search and embeddings in Python with SQL.",
+  "skills": [
+   "embeddings",
+   "python",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s203",
+  "title": "Backend Developer",
+  "company": "Sample Company Mysuru",
+  "location": "Mysuru",
+  "description": "Design REST APIs in Python with Django, PostgreSQL and Docker.",
+  "skills": [
+   "django",
+   "docker",
+   "python",
+   "rest apis",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s204",
+  "title": "Frontend Developer",
+  "company": "Sample Company Mysuru",
+  "location": "Mysuru",
+  "description": "Build interfaces with React, TypeScript and JavaScript, designed in Figma.",
+  "skills": [
+   "figma",
+   "javascript",
+   "react",
+   "typescript"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s205",
+  "title": "Full Stack Developer",
+  "company": "Sample Company Mysuru",
+  "location": "Mysuru",
+  "description": "Ship features with React, Node.js and SQL using Git.",
+  "skills": [
+   "git",
+   "node.js",
+   "react",
+   "sql"
+  ],
+  "min_years": 1
+ },
+ {
+  "id": "s206",
+  "title": "Data Analyst",
+  "company": "Sample Company Mysuru",
+  "location": "Mysuru",
+  "description": "Analyse business data with SQL, Excel and pandas.",
+  "skills": [
+   "excel",
+   "pandas",
+   "sql"
+  ],
+  "min_years": 0
+ },
+ {
+  "id": "s207",
+  "title": "ML Engineer",
+  "company": "Sample Company Mysuru",
+  "location": "Mysuru",
+  "description": "Train machine learning models with PyTorch and Python, deploy with Docker.",
+  "skills": [
+   "docker",
+   "machine learning",
+   "python",
+   "pytorch"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s208",
+  "title": "DevOps Engineer",
+  "company": "Sample Company Mysuru",
+  "location": "Mysuru",
+  "description": "Run Kubernetes and Docker on AWS.",
+  "skills": [
+   "aws",
+   "docker",
+   "git",
+   "kubernetes"
+  ],
+  "min_years": 3
+ },
+ {
+  "id": "s209",
+  "title": "Data Engineer",
+  "company": "Sample Company Mysuru",
+  "location": "Mysuru",
+  "description": "Build Spark pipelines in Python and SQL on AWS.",
+  "skills": [
+   "aws",
+   "python",
+   "spark",
+   "sql"
+  ],
+  "min_years": 2
+ },
+ {
+  "id": "s210",
+  "title": "Java Developer",
+  "company": "Sample Company Mysuru",
+  "location": "Mysuru",
+  "description": "Maintain Java services and REST APIs backed by SQL.",
+  "skills": [
+   "java",
+   "rest apis",
+   "sql"
+  ],
+  "min_years": 2
+ }
+]

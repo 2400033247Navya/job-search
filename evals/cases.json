@@ -1,0 +1,7 @@
+[
+ {"name":"ai","resume":"B.Tech student. Built LLM agents and RAG apps in Python with FastAPI.","relevant":["AI Engineer","Search Engineer"]},
+ {"name":"frontend","resume":"React and TypeScript developer, designs in Figma, writes JavaScript.","relevant":["Frontend Developer","Full Stack Developer"]},
+ {"name":"analyst","resume":"BSc graduate. SQL, Excel and pandas for business reporting.","relevant":["Data Analyst"]},
+ {"name":"devops","resume":"4 years running Kubernetes, Docker and AWS.","relevant":["DevOps Engineer"]},
+ {"name":"java","resume":"3 years of Java, REST APIs and MySQL.","relevant":["Java Developer","Backend Developer"]}
+]
